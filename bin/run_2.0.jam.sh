@@ -3,9 +3,9 @@
 #
 # This is a general-purporse backend script for HDF5 Performance Framework
 #
-# Author:   Hyo-Kyung Lee (hyoklee@hdfgroup.org)
+# Author: Hyo-Kyung Lee (hyoklee@hdfgroup.org)
 # 
-# Copyright (C) 2009-2025 The HDF Group, Inc. All Rights Reserved.
+# Copyright (C) 2009-2026 The HDF Group. All Rights Reserved.
 ###############################################################################
 
 ###############################################################################
@@ -154,6 +154,8 @@ cp /mnt/hdf/hyoklee/src/hdf5.hyoklee/config/libh5cc.in ./config/libh5cc.in
 # <hyokyung 2026.08. 7. 08:52:32>
 cp /mnt/hdf/hyoklee/src/jam/hdf5/tools/test/h5dump/CMakeTests.cmake ./tools/test/h5dump/CMakeTests.cmake
 # cp /home/hyoklee/CMakeLists.txt ./src/
+# <hyokyung 2026.12. 3. 09:59:44>
+cp /mnt/hdf/hyoklee/src/jam/hdf5/CMakeLists.txt ./CMakeLists.txt
 find . -name "CMakeLists.txt" -print0 | xargs -0 perl -pi.bak -e 's/VERSION 3\.26/VERSION 3\.18/g'
 cp /mnt/hdf/hyoklee/src/hdf5/config/HDF5Pkgconfig.cmake config/HDF5Pkgconfig.cmake
 mkdir build
