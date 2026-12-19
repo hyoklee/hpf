@@ -1,8 +1,8 @@
 {
-  "hdf5_sha": "eafe22ba4018b09f4c553512584c6e7bebd6238a",
+  "hdf5_sha": "270a4259549911daf63527251a84ca59b3be128a",
   "netcdf_sha": "c342b047146fc784b07cc3f167a0707f9407582d",
-  "clio_sha": "c961b88092039a0b941377d6f4d887147f7b128e",
-  "run_id": "50305515494",
-  "run_number": "139",
-  "completed_at": "2026-12-18T13:38:05Z"
+  "clio_sha": "a03044c59a536eb5e87ebf0bcad738b283ee9671",
+  "run_id": "50489681278",
+  "run_number": "140",
+  "completed_at": "2026-12-19T13:01:40Z"
 }
