@@ -1,8 +1,8 @@
 {
   "hdf5_sha": "b61b8a03fbbde226afae72d653a28085f483810a",
   "netcdf_sha": "e14cad6669c21a560fad6c2de0eb887932df61ff",
-  "clio_sha": "02a382359a6acf3e678db869ce74ac1153a3a431",
-  "run_id": "51799442686",
-  "run_number": "146",
-  "completed_at": "2026-12-25T14:35:03Z"
+  "clio_sha": "94beb67972fc94b75a1f9e75f858c81b2da91a85",
+  "run_id": "51957255099",
+  "run_number": "147",
+  "completed_at": "2026-12-26T14:04:16Z"
 }
